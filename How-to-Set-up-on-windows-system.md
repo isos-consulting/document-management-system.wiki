@@ -31,3 +31,7 @@ git clone https://github.com/isos-consulting/document-management-system.git
 
 ![image](https://user-images.githubusercontent.com/49608580/228156990-4cb1305d-e2c5-42bc-a602-972bd2c4ffe0.png)
 
+- confirm build results
+
+![image](https://user-images.githubusercontent.com/49608580/228157791-5c8c8316-83bb-4129-84d6-cde721d159e4.png)
+
