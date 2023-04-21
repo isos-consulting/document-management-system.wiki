@@ -1,4 +1,4 @@
-# How to regist metadatagroup
+# How to add metadatagroup
 1. Administration 탭을 선택합니다
 
 ![image](https://user-images.githubusercontent.com/49608580/233517960-4478070a-640d-4bfb-89cd-68d8ada39549.png)
