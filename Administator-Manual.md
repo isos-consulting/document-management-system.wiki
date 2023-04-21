@@ -39,3 +39,43 @@
 
 ```
 
+# How to add retention period field in document table
+1. Profiles 아이콘을 클릭합니다
+2. Edit 버튼을 클릭합니다
+
+![image](https://user-images.githubusercontent.com/49608580/233519072-beb8e9b1-3050-40c3-885d-3b7766f23076.png)
+
+3. General 탭에서 Wizard > metadata groups에서 Management를 선택합니다
+
+![image](https://user-images.githubusercontent.com/49608580/233519105-abd159c2-3af1-434d-8bae-dffb8ec2c6e0.png)
+
+4. Other 탭을 선택합니다
+5. File browser에 Column1에 okg: management.date를 선택합니다
+6. Edit 버튼을 클릭합니다
+
+![image](https://user-images.githubusercontent.com/49608580/233519122-aa3a5c76-9294-4e4c-aa75-d135444514a0.png)
+
+# How to register retention period scheduler
+1. Crontab 아이콘을 클릭합니다
+2. FileExpirationJob이 없다면 3번을 진행합니다
+3. New crontab 버튼을 클릭합니다
+
+![image](https://user-images.githubusercontent.com/49608580/233519227-f13d6ba4-1e83-4e78-915d-df5d45d88b38.png)
+
+4. 폼에 아래와 같이 내용을 작성합니다
+```
+  Name: FileExpirationJob
+  Mail: [none@nomail.com](mailto:none@nomail.com)
+  Expression: @daily
+  Active: ✔
+  File: FileExpirationJob.bsh
+```
+5. FileExpirationJob.bsh 파일이 없다면 [FileExpirationJob.bsh 파일 작성 방법](#fileexpirationjobbsh)을 참고하여 추가합니다
+6. Create 버튼을 클릭합니다
+
+![image](https://user-images.githubusercontent.com/49608580/233519287-481a8bfd-f8d4-4a1d-80b8-188c72774b36.png)
+
+# FileExpirationJob.bsh
+``` Java
+  new com.isos.scheduler.FileExpirationJob().run();
+```
