@@ -9,7 +9,7 @@
 ![image](https://user-images.githubusercontent.com/49608580/233517993-8e749c5a-eb0f-4d19-b452-e6dfc1d2528e.png)
 
 
-4. 편집창에 [문서 보존연한 필드 설정(XML)](#2)을 참고하여 정보를 추가합니다
+4. 편집창에 [문서 보존연한 필드 설정(XML)](#how-to-configure-retention-period-field(XML))을 참고하여 정보를 추가합니다
 5. Edit 버튼을 클릭합니다
 
 ![image](https://user-images.githubusercontent.com/49608580/233518018-cdf4472a-bca1-40e8-84a3-95ecfd3b650d.png)
