@@ -55,7 +55,7 @@
 
 ![image](https://user-images.githubusercontent.com/49608580/233519122-aa3a5c76-9294-4e4c-aa75-d135444514a0.png)
 
-# How to register retention period scheduler
+# How to add retention period scheduler
 1. Crontab 아이콘을 클릭합니다
 2. FileExpirationJob이 없다면 3번을 진행합니다
 3. New crontab 버튼을 클릭합니다
